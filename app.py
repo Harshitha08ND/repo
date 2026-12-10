@@ -14,7 +14,7 @@ class TestCalculator(unittest.TestCase):
     self.assertEqual(multiply(6,4),24)
 if __name__ == "__main__":
   print("Student Calculator Application")
-  print("Addition:",add(20,20))
+  print("Addition:",add(30,20))
   print("Sub:",add(20,10))
   print("Multiplication:",multiply(6,4))
   print("\n Executing Automated Tests...\n")
